@@ -1,0 +1,24 @@
+name: aloha
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10.12
+  - pip=23.0.1
+  - pytorch=2.7.1
+  - torchvision=0.16.1
+  - pytorch-cuda=12.6
+  - pyquaternion=0.9.9
+  - pyyaml=6.0
+  - rospkg=1.5.0
+  - pexpect=4.8.0
+  - mujoco=2.3.3
+  - dm_control=1.0.9
+  - py-opencv=4.5.4
+  - matplotlib=3.7.1
+  - einops=0.6.0
+  - packaging=23.0
+  - h5py=3.16.0
+  - pybind11=2.9.1
+  - ipython=8.12.0
