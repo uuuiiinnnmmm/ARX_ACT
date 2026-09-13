@@ -233,13 +233,13 @@ python3 visualize_episodes.py --dataset_dir /home/ccc/arx_1/data/arx_x5_task --e
 
 ## 依赖环境
 
-| 组件 | 版本 | 状态 |
-|------|------|------|
-| Python | 3.10.12 | OK |
-| PyTorch | 2.7.1+cu126 | OK |
-| CUDA | 可用 | OK |
-| OpenCV | 4.5.4 | OK |
-| h5py | 3.16.0 | OK |
-| einops | - | OK |
-| pybind11 | 2.9.1 | OK |
-| ARX X5 SDK | 已编译 | OK |
+| 组件 | 版本 |
+|------|------|
+| Python | 3.10.12 |
+| PyTorch | 2.7.1+cu126 |
+| CUDA | 可用 |
+| OpenCV | 4.5.4 |
+| h5py | 3.16.0 |
+| einops | - |
+| pybind11 | 2.9.1 |
+| ARX X5 SDK | 已编译 |
